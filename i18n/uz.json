@@ -1,0 +1,82 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "courses": "Dasturlar",
+    "teachers": "Blog",
+    "about": "Biz haqimizda",
+    "contact": "Aloqa",
+    "language": "Til"
+  },
+  "languages": {
+    "en": "Inglizcha",
+    "uz": "O'zbekcha",
+    "ru": "Ruscha"
+  },
+  "hero": {
+    "badge": "Ta'lim agentligiga xush kelibsiz",
+    "title": "Dunyodagi eng",
+    "titleHighlight": "Yaxshi O'qituvchilar",
+    "titleEnd": "bilan o'rganing",
+    "description": "Keng qamrovli onlayn kurslar, mutaxassis o'qituvchilar va dunyo miqyosida tan olingan sertifikatlar bilan salohiyatingizni oching.",
+    "getStarted": "Boshlash",
+    "watchDemo": "Demo ko'rish",
+    "stats": {
+      "students": "Talabalar",
+      "courses": "Kurslar",
+      "teachers": "O'qituvchilar"
+    }
+  },
+  "features": {
+    "badge": "Nima uchun bizni tanlaysiz",
+    "title": "Muvaffaqiyat uchun kerak bo'lgan hamma narsa",
+    "description": "Bizning keng qamrovli platformamiz samarali o'rganish uchun zarur bo'lgan barcha vositalar va resurslarni taqdim etadi.",
+    "onlineCourses": {
+      "title": "Onlayn Kurslar",
+      "description": "Moslashuvchan o'quv platformamiz orqali yuzlab kurslarga istalgan vaqtda, istalgan joyda kiring."
+    },
+    "expertTeachers": {
+      "title": "Mutaxassis O'qituvchilar",
+      "description": "Ko'p yillik real tajribaga ega sanoat mutaxassislaridan o'rganing."
+    },
+    "hugeLibrary": {
+      "title": "Katta Kutubxona",
+      "description": "Resurslar, darsliklar va o'quv materiallarining keng to'plamini o'rganing."
+    },
+    "certifications": {
+      "title": "Sertifikatlar",
+      "description": "Karyerangizni rivojlantirish va ko'nikmalaringizni tasdiqlash uchun tan olingan sertifikatlar oling."
+    }
+  },
+  "courses": {
+    "badge": "Mashhur Kurslar",
+    "title": "Bugun o'rganishni boshlang",
+    "description": "O'rganish maqsadlaringizga erishishga yordam beradigan eng mashhur kurslarimizni kashf eting.",
+    "enrollNow": "Hozir ro'yxatdan o'ting",
+    "viewAll": "Barcha kurslarni ko'rish",
+    "webDev": {
+      "title": "Veb Dasturlash Bootcamp",
+      "description": "React, Node.js va boshqalar bilan zamonaviy veb dasturlashni o'rganing"
+    },
+    "dataScience": {
+      "title": "Ma'lumotlar Fani Asoslari",
+      "description": "Python, statistika va mashinani o'rganish asoslarini o'rganing"
+    },
+    "uiux": {
+      "title": "UI/UX Dizayn Mahorati",
+      "description": "Chiroyli va foydalanuvchi uchun qulay raqamli tajribalar yarating"
+    }
+  },
+  "footer": {
+    "description": "Sifatli ta'lim, mutaxassis o'qituvchilar va innovatsion o'rganish yechimlari bilan butun dunyo bo'ylab o'rganuvchilarni qo'llab-quvvatlash.",
+    "quickLinks": "Tezkor havolalar",
+    "categories": "Kategoriyalar",
+    "contactInfo": "Aloqa ma'lumotlari",
+    "allCourses": "Barcha kurslar",
+    "ourTeachers": "Bizning o'qituvchilar",
+    "webDevelopment": "Veb dasturlash",
+    "dataScience": "Ma'lumotlar fani",
+    "design": "Dizayn",
+    "business": "Biznes",
+    "copyright": "© 2024 Ta'lim agentligi. Barcha huquqlar himoyalangan."
+  }
+}

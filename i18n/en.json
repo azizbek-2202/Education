@@ -1,0 +1,82 @@
+{
+  "nav": {
+    "home": "Home",
+    "courses": "Programs",
+    "teachers": "Blog",
+    "about": "About",
+    "contact": "Contact",
+    "language": "Language"
+  },
+  "languages": {
+    "en": "English",
+    "uz": "Uzbek",
+    "ru": "Russian"
+  },
+  "hero": {
+    "badge": "Welcome to Education Agency",
+    "title": "Learn with the",
+    "titleHighlight": "Best Teachers",
+    "titleEnd": "Worldwide",
+    "description": "Unlock your potential with our comprehensive online courses, expert instructors, and globally recognized certifications.",
+    "getStarted": "Get Started",
+    "watchDemo": "Watch Demo",
+    "stats": {
+      "students": "Students",
+      "courses": "Courses",
+      "teachers": "Teachers"
+    }
+  },
+  "features": {
+    "badge": "Why Choose Us",
+    "title": "Everything You Need to Succeed",
+    "description": "Our comprehensive platform provides all the tools and resources you need for effective learning.",
+    "onlineCourses": {
+      "title": "Online Courses",
+      "description": "Access hundreds of courses anytime, anywhere with our flexible learning platform."
+    },
+    "expertTeachers": {
+      "title": "Expert Teachers",
+      "description": "Learn from industry professionals with years of real-world experience."
+    },
+    "hugeLibrary": {
+      "title": "Huge Library",
+      "description": "Explore our vast collection of resources, tutorials, and learning materials."
+    },
+    "certifications": {
+      "title": "Certifications",
+      "description": "Earn recognized certificates to boost your career and validate your skills."
+    }
+  },
+  "courses": {
+    "badge": "Popular Courses",
+    "title": "Start Learning Today",
+    "description": "Discover our most popular courses designed to help you achieve your learning goals.",
+    "enrollNow": "Enroll Now",
+    "viewAll": "View All Courses",
+    "webDev": {
+      "title": "Web Development Bootcamp",
+      "description": "Master modern web development with React, Node.js, and more"
+    },
+    "dataScience": {
+      "title": "Data Science Fundamentals",
+      "description": "Learn Python, statistics, and machine learning basics"
+    },
+    "uiux": {
+      "title": "UI/UX Design Mastery",
+      "description": "Create beautiful and user-friendly digital experiences"
+    }
+  },
+  "footer": {
+    "description": "Empowering learners worldwide with quality education, expert instructors, and innovative learning solutions.",
+    "quickLinks": "Quick Links",
+    "categories": "Categories",
+    "contactInfo": "Contact Info",
+    "allCourses": "All Courses",
+    "ourTeachers": "Our Teachers",
+    "webDevelopment": "Web Development",
+    "dataScience": "Data Science",
+    "design": "Design",
+    "business": "Business",
+    "copyright": "© 2024 Education Agency. All rights reserved."
+  }
+}
